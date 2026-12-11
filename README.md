@@ -1,1 +1,1 @@
-Ustawienia (zębatka) → Własny CSS → wklej całą zawartość pliku MutsubaFIXED[X.X].css”.
+Ustawienia (zębatka) → Własny CSS → wklej całą zawartość pliku MutsubaFIXED1.0.css”.
